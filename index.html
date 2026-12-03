@@ -7,6 +7,9 @@
 <meta name="description" content="Árni Þór Lárusson (Arni Larusson) – Icelandic actor and voice actor for film, television, theatre and video games. Showreel, headshots, credits and contact.">
 <meta name="keywords" content="Árni Þór Lárusson, Arni Larusson, Icelandic actor, voice actor, LAMDA, True Detective, The Darkness, CBS, HBO, Netflix, Assassin's Creed Valhalla, Spider-Man, Reykjavík, casting">
 <link rel="canonical" href="https://arnilarusson.com/">
+<link rel="alternate" hreflang="en" href="https://arnilarusson.com/">
+<link rel="alternate" hreflang="is" href="https://arnilarusson.com/is/">
+<link rel="alternate" hreflang="x-default" href="https://arnilarusson.com/">
 <meta property="og:title" content="Árni Þór Lárusson · Actor & Voice Actor">
 <meta property="og:description" content="Icelandic actor and voice actor for film, television, theatre and video games. LAMDA trained. Based in Reykjavík and London.">
 <meta property="og:url" content="https://arnilarusson.com/">
@@ -94,6 +97,8 @@ nav {
 .nav-links { display: flex; gap: 28px; list-style: none; }
 .nav-links a { font-size: 0.7rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--text-dim); transition: color 0.3s; }
 .nav-links a:hover { color: var(--gold); }
+.nav-links a.lang-switch { color: var(--gold); border: 1px solid rgba(212,168,75,0.35); padding: 4px 9px; }
+.nav-links a.lang-switch:hover { background: var(--gold); color: var(--bg); }
 
 .nav-hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; z-index: 1100; background: none; border: none; padding: 8px; }
 .nav-hamburger span { width: 22px; height: 1.5px; background: var(--text); transition: all 0.3s; display: block; }
@@ -296,6 +301,7 @@ footer { padding: 32px clamp(20px, 6vw, 80px); border-top: 1px solid rgba(212,16
     <li><a href="#gallery" onclick="closeMenu()">Gallery</a></li>
     <li><a href="#credits" onclick="closeMenu()">Credits</a></li>
     <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+    <li><a href="/is/" hreflang="is" lang="is" class="lang-switch">IS</a></li>
   </ul>
   <button class="nav-hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu">
     <span></span><span></span><span></span>
